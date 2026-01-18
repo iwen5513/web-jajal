@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Web3 - Masa Depan Internet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4f46e5, #9333ea);
+      padding: 100px 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+      font-size: 50px;
+      margin-bottom: 10px;
+      animation: slideDown 1s ease;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .wallet-btn {
+      background: #4f46e5;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 18px;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .wallet-btn:hover {
+      background: #6366f1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #020617;
+      opacity: 0.7;
+    }
+
+    @keyframes fadeIn {
+      from {opacity:0}
+      to {opacity:1}
+    }
+
+    @keyframes slideDown {
+      from {transform: translateY(-40px); opacity:0}
+      to {transform: translateY(0); opacity:1}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Web3</h1>
+  <p>Masa Depan Internet Terdesentralisasi</p>
+  <button class="wallet-btn" onclick="connectWallet()">Connect Wallet</button>
+</header>
+
+<section>
+  <h2>Apa Itu Web3?</h2>
+  <p>Web3 adalah generasi baru internet berbasis blockchain yang memberi pengguna kendali penuh atas data dan aset digital.</p>
+</section>
+
+<section>
+  <h2>Teknologi Utama</h2>
+  <div class="grid">
+    <div class="card">Blockchain</div>
+    <div class="card">Cryptocurrency</div>
+    <div class="card">Smart Contract</div>
+    <div class="card">NFT</div>
+    <div class="card">DeFi</div>
+    <div class="card">DAO</div>
+  </div>
+</section>
+
+<section>
+  <h2>Masa Depan Web3</h2>
+  <p>Web3 akan digunakan untuk identitas digital, metaverse, sistem voting, dan ekonomi global.</p>
+</section>
+
+<footer>
+  © 2026 Web3 Personal Website
+</footer>
+
+<script>
+async function connectWallet() {
+  if (window.ethereum) {
+    const accounts = await ethereum.request({ method: 'eth_requestAccounts' });
+    alert("Wallet terhubung: " + accounts[0]);
+  } else {
+    alert("Silakan install MetaMask");
+  }
+}
+</script>
+
+</body>
+</html>
